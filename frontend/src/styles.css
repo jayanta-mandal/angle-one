@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(circle at 80% -15%, #162742 0%, transparent 40%), #070c14;
+    color: #e6edf7;
+  }
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
